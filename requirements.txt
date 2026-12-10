@@ -1,0 +1,18 @@
+# CivicPulse — Phase 1
+# Python 3.11+
+
+# Database and analytical engine
+duckdb==2.0.1
+
+# Data processing and transformation
+polars==2.2.0
+pandas==3.1.2
+
+# Data validation
+pandera[pandas,polars]==0.36.0
+
+# Interactive dashboard
+streamlit==1.68.0
+
+# Testing
+pytest==9.2.0
