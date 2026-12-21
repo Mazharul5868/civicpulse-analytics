@@ -2,7 +2,8 @@
 
 
 def main() -> None:
-    """Execute the CivicPulse pipeline."""
+    """Provide the pipeline entry point for future orchestration."""
+
     print("CivicPulse pipeline initialised successfully.")
 
 
